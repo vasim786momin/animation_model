@@ -2,6 +2,7 @@ import 'package:animation_model/lesson/lesson_01_animated_container.dart';
 import 'package:animation_model/lesson/lesson_02_curve.dart';
 import 'package:animation_model/lesson/lesson_03_opacity.dart';
 import 'package:animation_model/lesson/lesson_04_animated_align.dart';
+import 'package:animation_model/lesson/lesson_05_scale_rotation.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -20,7 +21,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home:  AnimatedAlignLesson()
+      home:  ScaleRotationLesson()
     );
   }
 
