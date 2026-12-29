@@ -1,4 +1,5 @@
 import 'package:animation_model/lesson/lesson_01_animated_container.dart';
+import 'package:animation_model/lesson/lesson_02_curve.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -17,9 +18,9 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home:  AnimatedContainerLesson()
+      home:  CurveLesson()
     );
   }
-  
+
 
 }
