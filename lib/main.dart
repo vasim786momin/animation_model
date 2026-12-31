@@ -4,6 +4,7 @@ import 'package:animation_model/lesson/lesson_03_opacity.dart';
 import 'package:animation_model/lesson/lesson_04_animated_align.dart';
 import 'package:animation_model/lesson/lesson_05_scale_rotation.dart';
 import 'package:animation_model/lesson/lesson_06_animated_switcher.dart';
+import 'package:animation_model/lesson/lesson_07_tween_animation.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -22,7 +23,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home:  AnimatedSwitcherLesson()
+      home:  TweenAnimationLesson()
     );
   }
 
