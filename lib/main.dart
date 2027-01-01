@@ -7,6 +7,7 @@ import 'package:animation_model/lesson/lesson_06_animated_switcher.dart';
 import 'package:animation_model/lesson/lesson_07_tween_animation.dart';
 import 'package:animation_model/lesson/lesson_08_page_transition.dart';
 import 'package:animation_model/lesson/lesson_09_animation_controller.dart';
+import 'package:animation_model/lesson/lesson_10_staggered_animation.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -25,7 +26,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home:  AnimationControllerLesson()
+      home:  StaggeredAnimation()
     );
   }
 
